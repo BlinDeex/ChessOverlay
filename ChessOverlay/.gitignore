@@ -1,0 +1,7 @@
+﻿bin/
+obj/
+.idea/
+*.session
+Logs/
+X64/
+X86/
